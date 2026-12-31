@@ -1,0 +1,6 @@
+name = "Undertale Beta"
+home = "https://discord.com/channels/731205301247803413/1148330675452264499"
+default_url = "https://github.com/jonloveslegos/Archipelago/releases/download/undertale-beta-{{version}}/undertale_beta.apworld"
+
+[versions]
+"2.0.0-4" = {}
